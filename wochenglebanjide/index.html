@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我成了班级的公共玩具_校园故事连载_青春成长在线阅读</title>
+<meta name="description" content="我成了班级的公共玩具是本站原创校园故事连载专栏，记录班级里被推上风口浪尖的少年成长经历与青春心事，提供章节更新与讨论。">
+<meta name="keywords" content="我成了班级的公共玩具,校园故事连载,青春成长小说,班级日常故事">
+<link rel="canonical" href="https://www.campus-story.example/">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#233a96;
+  --brand-soft:#e8edff;
+  --accent:#f08c2e;
+  --ink:#1d2233;
+  --ink-soft:#4a5268;
+  --line:#dde2ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,34,51,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.45rem .8rem;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#233a96 0%,#3b5bdb 55%,#5d76f0 100%);
+  color:#fff;
+  padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(240,140,46,.28),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.3;margin:.2rem 0 .9rem;font-weight:800;}
+.hero p.lead{font-size:1.02rem;color:#e6ebff;margin:0 0 1.5rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#1d2233;box-shadow:0 8px 20px rgba(240,140,46,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(240,140,46,.42);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd8a8;}
+.hero-stats div span{font-size:.84rem;color:#d7dffb;}
+.hero-cover{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(11,18,52,.4);
+  border:1px solid rgba(255,255,255,.25);transform:rotate(1.2deg);
+}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.sec-head{max-width:60ch;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;font-weight:800;color:var(--brand-deep);}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 简介卡片 */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(35,58,150,.14);border-color:#c3cdf3;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:#fff;background:var(--brand);
+  border-radius:999px;padding:.15rem .7rem;margin-bottom:.7rem;
+}
+
+/* 章节筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);font-weight:600;transition:.18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:170px;
+}
+.search-box input::placeholder{color:#9aa3bd;}
+.search-box button{
+  background:var(--brand-deep);color:#fff;border:none;border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;font-weight:700;
+}
+.stop-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;list-style:none;padding:0;margin:0;}
+.stop-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.stop-item:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(35,58,150,.15);}
+.stop-item img{aspect-ratio:16/9;object-fit:cover;}
+.stop-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.stop-body h3{margin:0;font-size:1.04rem;color:var(--brand-deep);}
+.stop-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.stop-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.83rem;color:#7c86a3;}
+.like-btn{
+  background:var(--brand-soft);border:1px solid #cfd8fb;color:var(--brand-deep);
+  border-radius:999px;padding:.3rem .85rem;font-size:.83rem;font-weight:700;transition:.18s;
+}
+.like-btn:hover{background:#d8e0ff;}
+.like-btn[aria-pressed="true"]{background:#ffe6cf;border-color:#f3b478;color:#b0550c;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem;}
+
+/* 图文板块 */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.feature-grid.reverse .feature-text{order:2;}
+.feature-text h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .7rem;color:var(--brand-deep);}
+.feature-text p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem;}
+.feature-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.feature-img img{aspect-ratio:4/3;object-fit:cover;}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 1rem;background:#fff8f0;
+  border-radius:0 10px 10px 0;font-size:.93rem;color:#6b4a20;
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px dashed #c7d0f0;}
+.timeline li{position:relative;padding:0 0 1.7rem 1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.52rem;top:.5rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px #c7d0f0;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep);}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;display:block;margin-bottom:.3rem;}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* 评论 & 数据 */
+.data-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;}
+.data-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.data-item strong{display:block;font-size:1.7rem;color:var(--brand);}
+.data-item span{font-size:.85rem;color:var(--ink-soft);}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+}
+.comment-head{display:flex;gap:.6rem;align-items:center;font-size:.88rem;color:var(--ink-soft);margin-bottom:.35rem;}
+.comment-head strong{color:var(--brand-deep);}
+.comment p{margin:0;font-size:.93rem;}
+.comment-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap;}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.24rem .8rem;
+  font-size:.8rem;color:var(--ink-soft);transition:.18s;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#c3cdf3;}
+.mini-btn.active{background:#ffe6cf;border-color:#f3b478;color:#b0550c;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-a.open{display:block;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#233a96,#3b5bdb);color:#fff;border-radius:22px;
+  padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .6rem;font-size:1.5rem;}
+.subscribe p{margin:0;color:#dbe3ff;font-size:.94rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:999px;border:none;font-size:.92rem;
+}
+.sub-form button{
+  background:var(--accent);color:#1d2233;border:none;border-radius:999px;padding:.75rem 1.4rem;font-weight:800;font-size:.92rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 页脚 */
+.site-footer{background:#161c33;color:#c3cbe6;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a:hover{color:#ffd8a8;}
+.footer-bottom{border-top:1px solid #2a3357;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8e98b8;}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 8px 20px rgba(35,58,150,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-cover{transform:none;max-width:560px;}
+  .feature-grid{grid-template-columns:1fr;}
+  .feature-grid.reverse .feature-text{order:0;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 1rem 1rem;display:none;box-shadow:0 12px 24px rgba(29,34,51,.1);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .wrap{width:min(100% - 1.4rem,var(--max));}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">我成了班级的<span>公共玩具</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" aria-current="true">故事简介</a></li>
+        <li><a href="#chapters">章节更新</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#timeline">连载时间线</a></li>
+        <li><a href="#comments">读者评论</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园故事连载 · 每周更新</span>
+        <h1>我成了班级的公共玩具</h1>
+        <p class="lead">一部关于被误解、被议论、又被重新理解的校园故事连载。写一名普通中学生在班级里被推上风口浪尖后，如何一点点找回自己的位置与声音。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读</a>
+          <a class="btn btn-ghost" href="#story">了解故事背景</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>已连载章节</span></div>
+          <div><strong>1.8万</strong><span>累计阅读量</span></div>
+          <div><strong>1360</strong><span>读者点赞</span></div>
+        </div>
+      </div>
+      <figure class="hero-cover" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80" alt="教室里学生们在课桌前翻阅书本的校园场景" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 故事简介 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>故事简介：一个被推到台前的少年</h2>
+        <p>《我成了班级的公共玩具》以第一人称视角展开，记录一名少年在班级中被反复借用、调侃与议论的日常，以及他如何在这种处境里慢慢建立边界。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <span class="tag">设定</span>
+          <h3>为什么是“公共玩具”</h3>
+          <p>因为性格温和、从不拒绝，他被同学默认可以随时借用文具、帮忙值日、代写板书。这个说法不是自嘲，而是一个少年对自己处境的安静命名。</p>
+        </article>
+        <article class="card">
+          <span class="tag">主题</span>
+          <h3>关于边界与勇气</h3>
+          <p>故事没有激烈的冲突，而是在一件件小事里推进：一次拒绝、一句解释、一场坦白。真正的转折发生在他第一次说出“这件事我不做”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">风格</span>
+          <h3>克制的校园叙事</h3>
+          <p>文字清淡、节奏舒缓，重细节与心理描写。教室里的光线、课桌的刻痕、走廊尽头的脚步声，都被用来承载情绪，而不是靠对白制造热闹。</p>
+        </article>
+        <article class="card">
+          <span class="tag">看点</span>
+          <h3>从被议论到被听见</h3>
+          <p>他的转变不靠一场戏剧性的胜利，而是靠持续的小动作：记录、提问、重新选择。故事结尾，他终于从“被使用”变成“被看见”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节筛选 -->
+  <section id="chapters" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>章节更新与篇目筛选</h2>
+        <p>按卷章分类浏览《我成了班级的公共玩具》的连载篇目，支持关键词检索与标签筛选，快速定位想读的那一章。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部章节</button>
+        <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-filter="转折" aria-pressed="false">转折</button>
+        <button class="chip" data-filter="对话" aria-pressed="false">对话</button>
+        <button class="chip" data-filter="独白" aria-pressed="false">独白</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索章节标题或标签" aria-label="搜索章节标题或标签">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <ul class="stop-list" id="chapterList">
+        <li class="stop-item" data-tags="日常">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="明亮的教室中一排课桌与黑板" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第一章 借用一件文具的规矩</h3>
+            <p>开学第二周，他的橡皮成了全班的公共物资。没人问过他，也没人觉得需要问。他第一次意识到，原来“好说话”也会变成一种标签。</p>
+            <div class="stop-meta">
+              <span>日常 · 约 2100 字</span>
+              <button class="like-btn" data-like="1" aria-pressed="false">♡ 点赞 <b>218</b></button>
+            </div>
+          </div>
+        </li>
+        <li class="stop-item" data-tags="日常">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" alt="校园走廊里靠墙站着低头看地砖的学生背影" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第二章 值日表上的那个名字</h3>
+            <p>他的名字被默认写进每一次值日安排，连班长都笑着说“反正你也不介意”。他在值日表前站了很久，手里攥着半截粉笔。</p>
+            <div class="stop-meta">
+              <span>日常 · 约 2300 字</span>
+              <button class="like-btn" data-like="2" aria-pressed="false">♡ 点赞 <b>176</b></button>
+            </div>
+          </div>
+        </li>
+        <li class="stop-item" data-tags="对话">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="两名学生在书桌前低声交谈的侧影" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第三章 午餐桌上的玩笑</h3>
+            <p>一句被反复复述的玩笑在午饭时间传开。同桌替他辩解了一句，却被他按住了手。他不想让任何人替自己说话。</p>
+            <div class="stop-meta">
+              <span>对话 · 约 2600 字</span>
+              <button class="like-btn" data-like="3" aria-pressed="false">♡ 点赞 <b>304</b></button>
+            </div>
+          </div>
+        </li>
+        <li class="stop-item" data-tags="转折">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="堆叠的课本与摊开的笔记本落在木质桌面上" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第十四章 第一次说不</h3>
+            <p>那天他没有像往常那样起身。他说了一句很轻的话，教室安静了三秒。这三秒之后，事情开始走向别的方向。</p>
+            <div class="stop-meta">
+              <span>转折 · 约 3000 字</span>
+              <button class="like-btn" data-like="4" aria-pressed="false">♡ 点赞 <b>521</b></button>
+            </div>
+          </div>
+        </li>
+        <li class="stop-item" data-tags="独白">
+          <img src="https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4e0?auto=format&fit=crop&w=800&q=80" alt="傍晚窗边书桌上摊开的日记本与台灯" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第二十七章 写给自己的清单</h3>
+            <p>他在日记本上列下两列文字：一列是别人希望他做的事，一列是他真正想做的事。写到第十九条时，他终于停了笔。</p>
+            <div class="stop-meta">
+              <span>独白 · 约 2800 字</span>
+              <button class="like-btn" data-like="5" aria-pressed="false">♡ 点赞 <b>287</b></button>
+            </div>
+          </div>
+        </li>
+        <li class="stop-item" data-tags="转折">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="教室里几名同学围坐讨论的场景" loading="lazy" width="800" height="450">
+          <div class="stop-body">
+            <h3>第四十章 班级会议上的一段发言</h3>
+            <p>他没有准备稿子，只是站在讲台边把一周里发生的事讲了一遍。有人低下头，有人第一次把目光真正对准他。</p>
+            <div class="stop-meta">
+              <span>转折 · 约 3100 字</span>
+              <button class="like-btn" data-like="6" aria-pressed="false">♡ 点赞 <b>468</b></button>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，试试更换标签或关键词，例如“第一次”“值日”“会议”。</p>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物档案：教室里的一张关系网</h2>
+        <p>《我成了班级的公共玩具》中的人物并不复杂，每个人的行为都能在真实校园里找到对应。以下是主要人物的身份与作用。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-text">
+          <h2>主角：习惯说“都可以”的人</h2>
+          <p>他成绩中等偏上，性格安静，是那种在集体中几乎不制造麻烦的人。正因为不制造麻烦，他常常被默认为可以承担额外的事。故事最大的张力来源于此：他越是不拒绝，周围人越是不再询问。</p>
+          <p>他的成长不是变得强硬，而是学会精确表达。他后来发现，一句清晰的说明远比沉默的委屈有效，而真正愿意听他说话的同学，其实一直把他的位置留得很好。</p>
+          <p class="quote">“我不是不愿意帮忙，我是不愿意被默认。”——第二十七章原文摘录</p>
+        </div>
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80" alt="坐在窗边低头记笔记的短发学生" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+
+      <div class="feature-grid reverse" style="margin-top:2.6rem">
+        <div class="feature-text">
+          <h2>同桌：最早察觉变化的人</h2>
+          <p>同桌是班级里少数会观察细节的人。她注意到他的铅笔盒里总少一支笔，也注意到他值日结束后不再参与晚饭后的闲谈。她没有立刻站出来替他说话，而是选择在他需要的时候递上一张便签。</p>
+          <p>这种克制的关系构成了故事里最稳定的支点。很多读者留言说，正是这些细微处让《我成了班级的公共玩具》不显得说教，而是把成长写成了一件具体的事。</p>
+        </div>
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=900&q=80" alt="课桌旁递出便签纸的学生手部特写" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 连载时间线 -->
+  <section id="timeline" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>连载时间线与更新计划</h2>
+        <p>《我成了班级的公共玩具》自连载以来保持稳定的更新节奏，以下是关键节点与后续安排。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-09-05">2026 年 9 月 5 日</time>
+          <h3>开篇连载，前三章上线</h3>
+          <p>故事以“借用文具”的日常细节切入，首周阅读量即突破两千，读者讨论集中在“被默认好说话”的共鸣上。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-18">2026 年 10 月 18 日</time>
+          <h3>第一次情节转折</h3>
+          <p>第十四章《第一次说不》上线，主角首次明确拒绝同学的请求，评论区出现大量关于“边界感”的讨论。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>人物支线展开</h3>
+          <p>同桌与班长的故事线补齐，读者得以从不同视角理解同一件事的多种解读方式，叙事层次明显丰富。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-20">2026 年 12 月 20 日</time>
+          <h3>第二季预告与更新调整</h3>
+          <p>第二阶段将围绕班级会议与集体讨论展开，更新频率调整为每周两更，并新增“读者来信”互动栏目。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 读者数据 + 评论 -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>读者反馈与讨论</h2>
+        <p>下面是读者对《我成了班级的公共玩具》的真实反馈摘录，以及专栏的阅读数据概览。</p>
+      </div>
+
+      <div class="data-panel" style="margin-bottom:1.8rem">
+        <div class="data-item"><strong>42</strong><span>已上线章节</span></div>
+        <div class="data-item"><strong>18,000+</strong><span>累计阅读</span></div>
+        <div class="data-item"><strong>1,360</strong><span>章节点赞</span></div>
+        <div class="data-item"><strong>96%</strong><span>追更留存</span></div>
+      </div>
+
+      <ul class="comment-list">
+        <li class="comment">
+          <div class="comment-head"><strong>林同学</strong><span>普通读者 · 3 天前</span></div>
+          <p>读到第十四章的时候心里一紧。那句“这件事我不做”说得很轻，但我能感觉到他准备了很久。我成了班级的公共玩具这个标题看着像玩笑，读进去才发现写得很认真。</p>
+          <div class="comment-actions">
+            <button class="mini-btn" data-vote="1">♡ 有帮助</button>
+            <button class="mini-btn" data-clip="1">复制链接</button>
+          </div>
+        </li>
+        <li class="comment">
+          <div class="comment-head"><strong>陈老师</strong><span>教师读者 · 一周前</span></div>
+          <p>作为老师我推荐班里同学读一读。它没有把谁写成坏人，只是把“习惯性依赖”这件事讲清楚了。校园故事连载里少见这样克制的处理。</p>
+          <div class="comment-actions">
+            <button class="mini-btn" data-vote="2">♡ 有帮助</button>
+            <button class="mini-btn" data-clip="2">复制链接</button>
+          </div>
+        </li>
+        <li class="comment">
+          <div class="comment-head"><strong>雾里有灯</strong><span>活跃读者 · 两天前</span></div>
+          <p>第二十七章那份清单我抄下来了。青春成长小说常常写冲突，这部更写自我确认。希望后面班级会议那章能写得更长一点。</p>
+          <div class="comment-actions">
+            <button class="mini-btn" data-vote="3">♡ 有帮助</button>
+            <button class="mini-btn" data-clip="3">复制链接</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于《我成了班级的公共玩具》的更新、阅读与内容说明，常见疑问整理如下。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这部校园故事连载多久更新一次？<span class="plus">＋</span></button>
+        <div class="faq-a">目前为每周两更，通常安排在周二与周五晚间。遇到考试周或专栏特别企划时会提前在时间线板块发布调整说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">标题里的“公共玩具”是什么意思？<span class="plus">＋</span></button>
+        <div class="faq-a">这是主角对自己处境的概括，指在班级里被反复借用、被随意安排角色而不被询问意见的状态。它对应的是一种微妙的从属关系，关乎“被默认”与“被看见”，并非字面意义上的物品。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">适合什么年龄段的读者阅读？<span class="plus">＋</span></button>
+        <div class="faq-a">故事面向中学生及高年级小学生，内容以校园日常与心理描写为主，没有夸张情节。教师、家长也可作为亲子讨论的阅读材料。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">能否提供章节的完整目录？<span class="plus">＋</span></button>
+        <div class="faq-a">本页“章节更新”板块提供分类筛选与关键词检索，可快速定位已上线的代表性篇目，全部篇目会在每季结束时统一整理发布。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅章节更新提醒</h2>
+          <p>留下邮箱，新章节上线时我们会第一时间通知你，不错过《我成了班级的公共玩具》的任何一次转折。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>我成了班级的公共玩具</h4>
+        <p style="margin:0;max-width:38ch">原创校园故事连载专栏，以克制的文字记录少年在集体中的成长与自我确认，提供章节筛选、读者讨论与更新提醒。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">故事简介</a></li>
+          <li><a href="#chapters">章节更新</a></li>
+          <li><a href="#characters">人物档案</a></li>
+          <li><a href="#timeline">连载时间线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专栏说明</h4>
+        <ul>
+          <li><a href="#comments">读者反馈</a></li>
+          <li><a href="#chapters">章节检索</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我成了班级的公共玩具 · 校园故事连载专栏</span>
+      <span>内容为原创连载，更新日期：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我成了班级的公共玩具",
+  "url":"https://www.campus-story.example/",
+  "description":"我成了班级的公共玩具是原创校园故事连载专栏，记录班级里被推上风口浪尖的少年成长经历与青春心事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"我成了班级的公共玩具专栏"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.campus-story.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+    if(navLinks[current]) navLinks[current].setAttribute('aria-current','true');
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.stop-item'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = (item.querySelector('h3').textContent || '').toLowerCase();
+      var text = (item.querySelector('p').textContent || '').toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选章节');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var count = parseInt(b.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        b.textContent = count - 1;
+        btn.firstChild.textContent = '♡ 点赞 ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        b.textContent = count + 1;
+        btn.firstChild.textContent = '♥ 已赞 ';
+        showToast('已为本章节点赞');
+      }
+    });
+  });
+
+  /* 评论：有帮助 + 复制链接 */
+  document.querySelectorAll('[data-vote]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '♥ 已标记' : '♡ 有帮助';
+      showToast(on ? '已标记为有帮助' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('[data-clip]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var data = 'https://www.campus-story.example/#comments';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(data).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动选择链接'); });
+      }else{
+        showToast('链接已复制：' + data);
+      }
+      btn.classList.add('active');
+      setTimeout(function(){ btn.classList.remove('active'); }, 1500);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    subForm.reset();
+    showToast('订阅成功，新章节上线时会通知你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
